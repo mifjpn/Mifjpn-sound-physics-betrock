@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Sound Physics (Bedrock)",
+    "description": "Standalone 24kHz Waveguide Reverb & Occlusion Audio Pack (Zero Visual/Behavior Interference / MIT)",
+    "uuid": "d959f151-ef87-57bc-8e64-8642f5d6be02",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Waveguide Spatial Audio",
+      "uuid": "916a5d6f-986e-5c82-b99b-9336f9f1846a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

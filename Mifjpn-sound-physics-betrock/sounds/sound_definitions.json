@@ -1,0 +1,665 @@
+{
+  "format_version": "1.20.20",
+  "sound_definitions": {
+    "random.explode": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/blast_echo_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/blast_echo_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/blast_echo_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/blast_echo_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/blast_echo_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "ambient.weather.thunder": {
+      "category": "weather",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "ambient.weather.lightning.impact": {
+      "category": "weather",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/thunder_roll_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "ambient.weather.rain": {
+      "category": "weather",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/rain_canopy_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/rain_canopy_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/rain_canopy_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/rain_canopy_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/rain_canopy_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "ambient.cave": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/cave_modal_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/cave_modal_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/cave_modal_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/cave_modal_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/cave_modal_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "drip.water.pointed_dripstone": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "drip.lava.pointed_dripstone": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/drip_echo_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "liquid.water": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "ambient.underwater.enter": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "ambient.underwater.exit": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/water_occl_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "game.player.swim.splash": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "random.splash": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/splash_echo_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "liquid.lava": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "liquid.lavapop": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/lava_chamber_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "random.bowhit": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/arrow_ric_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/arrow_ric_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/arrow_ric_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/arrow_ric_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/arrow_ric_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "item.trident.hit_ground": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "item.trident.return": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "item.trident.thunder": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/trident_ring_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "chime.amethyst_block": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "resonate.amethyst_block": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/amethyst_res_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "portal.portal": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "portal.travel": {
+      "category": "block",
+      "sounds": [
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_1",
+          "volume": 0.78,
+          "pitch": 0.97
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_2",
+          "volume": 0.78,
+          "pitch": 0.99
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_3",
+          "volume": 0.78,
+          "pitch": 1.01
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_4",
+          "volume": 0.78,
+          "pitch": 1.03
+        },
+        {
+          "name": "sounds/mifjpn_sound_physics/portal_swirl_5",
+          "volume": 0.78,
+          "pitch": 1.05
+        }
+      ]
+    }
+  }
+}
